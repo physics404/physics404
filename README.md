@@ -16,7 +16,7 @@
 
 ```txt
 ▸ En ce moment: Plugins Minecraft
-▸ J'apprends  : Java et C
+▸ J'apprends  : Java, C, Rust
 ▸ Fun fact    : Je suis trop honnete
 ```
 
@@ -28,6 +28,7 @@
 
 <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" />
+<img src="https://img.shields.io/badge/rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Terraform-000000?style=for-the-badge&logo=terraform&logoColor=white" />
 <img src="https://img.shields.io/badge/Kubernetes-000000?style=for-the-badge&logo=kubernetes&logoColor=white" />
